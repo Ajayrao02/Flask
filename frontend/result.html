@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Details</title>
+</head>
+<body>
+    <h2>
+        Contact details entered
+    </h2>
+    {% if contact %}
+        {% for item in contact %}
+            <p>Name : {{item.name}}</p>
+            <p>Gmail : {{item.gmail}}</p>
+        {% endfor %}
+    {% else %}
+        <p>No contact Found</p>
+    {% endif %}
+</body>
+</html>
